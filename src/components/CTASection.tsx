@@ -27,7 +27,8 @@ export function CTASection() {
                   </div>
                   <div>
                     <p className="font-medium">Email</p>
-                    <p className="text-primary-foreground/80">[your email]</p>
+                    <p className="text-primary-foreground/80"><a href="mailto:globox.ae@gmail.com">globox.ae@gmail.com</a>
+</p>
                   </div>
                 </div>
                 
@@ -37,7 +38,7 @@ export function CTASection() {
                   </div>
                   <div>
                     <p className="font-medium">Phone/WhatsApp</p>
-                    <p className="text-primary-foreground/80">[your number]</p>
+                    <p className="text-primary-foreground/80"><a href="tel: +971526495676">+971 56 471 2209</a></p>
                   </div>
                 </div>
                 

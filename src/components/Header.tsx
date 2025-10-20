@@ -6,9 +6,15 @@ export function Header() {
     <header className="border-b bg-white sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-            <Package className="h-6 w-6 text-primary-foreground" />
-          </div>
+          <div className="size-10 rounded-xl overflow-hidden flex items-center justify-center">
+                <img
+                  src="/android-chrome-192x192.png" // or /logo.png
+                  alt="globox.ae logo"
+                  className="h-full w-full object-contain transform origin-center scale-[1.14]"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
           <div>
             <h1 className="text-xl font-bold text-primary">globox.ae</h1>
             <p className="text-xs text-muted-foreground">Global Procurement Partner</p>
